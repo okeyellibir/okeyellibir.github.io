@@ -1,0 +1,41 @@
+# Mexican Train: Large Tiles
+
+> Classic Mexican Train dominoes with big, clear tiles. Play offline against fair computer players, with no time limits. Coming soon to Google Play.
+
+Developer: Tercan Studio. Platform: Android. Languages: English, Spanish, Turkish. Status on 2026-12-24: not yet released.
+
+## Pages
+- [Mexican Train: Large Tiles](https://okeyellibir.github.io/mexican-train/): English
+- [Mexican Train rules: how to play with a double-12 set](https://okeyellibir.github.io/mexican-train/rules/): English
+- [Mexican Train: Büyük Taşlar](https://okeyellibir.github.io/mexican-train/tr/): Türkçe
+- [Mexican Train kuralları: çift-12 domino ile nasıl oynanır?](https://okeyellibir.github.io/mexican-train/tr/kurallar/): Türkçe
+- [Tren Mexicano: Fichas Grandes](https://okeyellibir.github.io/mexican-train/es/): Español
+- [Reglas del Tren Mexicano: cómo se juega con dominó doble 12](https://okeyellibir.github.io/mexican-train/es/reglas/): Español
+- [Privacy policy](https://okeyellibir.github.io/mexican-train/privacy/)
+- [Terms of use](https://okeyellibir.github.io/mexican-train/terms/)
+
+## Questions and answers
+
+### What is Mexican Train?
+Mexican Train is a domino game. Everyone builds a line of matching tiles, called a train, from a double in the center of the table. There is also one shared train, the Mexican Train, that anyone can play on. You try to get rid of your tiles, and the lowest score wins.
+
+### Does the game work offline?
+Yes. You can play without an internet connection. Ads and purchases need a connection.
+
+### Which domino set does it use?
+A double-12 set with 91 tiles. A full game has 13 hands, from 12-12 down to 0-0. The short game has 5 hands.
+
+### How many people can play?
+You play against 1, 2 or 3 computer players. There is no online play against other people.
+
+### Does the computer cheat?
+No. The computer sees only its own tiles and what is on the table. Every shuffle is random and the level never changes the deal.
+
+### Are there ads?
+Yes, but never in the middle of a hand. You can remove them with an optional purchase in the game.
+
+### Which languages are available?
+English, Spanish and Turkish.
+
+### When can I download it?
+The Android version is being prepared for Google Play. The link will be added to this page when it is available.
