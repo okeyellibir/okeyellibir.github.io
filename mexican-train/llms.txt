@@ -2,7 +2,7 @@
 
 > Classic Mexican Train dominoes with big, clear tiles. Play offline against fair computer players, with no time limits. Coming soon to Google Play.
 
-Developer: Tercan Studio. Platform: Android. Languages: English, Spanish, Turkish. Status on 2026-12-25: not yet released.
+Developer: Tercan Studio. Platform: Android. Languages: English, Spanish, Turkish. Status on 2026-12-26: not yet released.
 
 ## Pages
 - [Mexican Train: Large Tiles](https://okeyellibir.github.io/mexican-train/): English
@@ -32,7 +32,7 @@ You play against 1, 2 or 3 computer players. There is no online play against oth
 No. The computer sees only its own tiles and what is on the table. Every shuffle is random and the level never changes the deal.
 
 ### Are there ads?
-Yes, but they never interrupt a hand. Extra hints and the suggested train open with a short ad, only if you choose to watch it. An optional purchase in the game removes all ads.
+Not for the first 7 days: the game is completely ad-free after you first open it. After that there are ads, but they never interrupt a hand. Extra hints and the suggested train open with a short ad, only if you choose to watch it. An optional one-time purchase in the game removes all ads.
 
 ### Which languages are available?
 English, Spanish and Turkish.
